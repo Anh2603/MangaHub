@@ -11,7 +11,6 @@ chapter-release notifications, and discuss titles. No manga pages are hosted.
   (verified here with Node.js 24.14.1). Node.js is not required to run the
   Go backend, catalog, or TUI. No npm install is needed for these checks.
 - PowerShell for the provided `.ps1` verification and packaging scripts.
-- Three terminals, minimum 110 columns × 35 rows for the TUI.
 - Dependencies: `go mod download`. No Redis, Docker, or external metadata API required.
 
 ## Run
